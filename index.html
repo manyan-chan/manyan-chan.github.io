@@ -532,7 +532,7 @@
   </footer>
 
   <!-- ===================================================================== -->
-  <!-- RESUME SHEET MODAL (TWO TAILORED VERSIONS + PRINT TO PDF)             -->
+  <!-- RESUME SHEET MODAL (LIVE-SYNCED FROM GITHUB.COM/MANYAN-CHAN/RESUME)   -->
   <!-- ===================================================================== -->
   <div
     class="modal"
@@ -546,25 +546,13 @@
 
     <div class="modal__dialog">
       <div class="modal__toolbar">
-        <div class="segmented" role="tablist" aria-label="Resume Version">
-          <button
-            type="button"
-            role="tab"
-            aria-selected="true"
-            class="segmented__btn is-active"
-            id="cv-tab-quant"
-          >
-            Quantitative Developer
-          </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected="false"
-            class="segmented__btn"
-            id="cv-tab-trading"
-          >
-            Electronic Trading Engineer
-          </button>
+        <div class="segmented" role="tablist" aria-label="Resume Variant">
+          <button type="button" role="tab" aria-selected="true" class="segmented__btn is-active" data-cv-variant="quant" id="cv-tab-quant">Quant</button>
+          <button type="button" role="tab" aria-selected="false" class="segmented__btn" data-cv-variant="dev" id="cv-tab-dev">Software</button>
+          <button type="button" role="tab" aria-selected="false" class="segmented__btn" data-cv-variant="support" id="cv-tab-support">Support</button>
+          <button type="button" role="tab" aria-selected="false" class="segmented__btn" data-cv-variant="data" id="cv-tab-data">Data</button>
+          <button type="button" role="tab" aria-selected="false" class="segmented__btn" data-cv-variant="ai" id="cv-tab-ai">AI / ML</button>
+          <button type="button" role="tab" aria-selected="false" class="segmented__btn" data-cv-variant="devops" id="cv-tab-devops">DevOps</button>
         </div>
 
         <div class="modal__toolbar-actions">
@@ -573,219 +561,33 @@
         </div>
       </div>
 
+      <div class="modal__source-bar">
+        <span class="modal__source-status" id="resume-source-status">
+          Synced live from github.com/manyan-chan/resume
+        </span>
+        <div class="modal__source-links">
+          <a href="https://github.com/manyan-chan/resume/blob/HEAD/resume_quant.tex" target="_blank" rel="noopener noreferrer" id="resume-source-file-link">Source (.tex) &rsaquo;</a>
+          <a href="https://github.com/manyan-chan/resume/actions/workflows/compile-resume.yml" target="_blank" rel="noopener noreferrer" id="resume-actions-link">Compiled PDFs &rsaquo;</a>
+          <a href="https://github.com/manyan-chan/resume" target="_blank" rel="noopener noreferrer" id="resume-repo-link">GitHub Repo &rsaquo;</a>
+        </div>
+      </div>
+
       <div class="modal__body" id="resume-sheet-container">
         <header class="cv-header">
           <h2 class="cv-header__name" id="resume-modal-title">MAN YAN CHAN</h2>
+          <p class="cv-header__subtitle" id="resume-header-subtitle">Quantitative Developer | Derivatives, Electronic Trading &amp; Backtesting</p>
           <p class="cv-header__meta">
-            Hong Kong &middot; +852 56924792 &middot;
-            <a href="mailto:richard.mychan@gmail.com">richard.mychan@gmail.com</a>
-          </p>
-          <p class="cv-header__meta">
-            <a href="https://github.com/manyan-chan" target="_blank" rel="noopener noreferrer">GitHub</a> &middot;
-            <a href="https://linkedin.com/in/richard-chanmy" target="_blank" rel="noopener noreferrer">LinkedIn</a> &middot;
-            <a href="https://manyan-chan.github.io" target="_blank" rel="noopener noreferrer">manyan-chan.github.io</a>
+            Hong Kong &middot; +852 5692 4792 &middot;
+            <a href="mailto:richard.mychan@gmail.com">richard.mychan@gmail.com</a> &middot;
+            <a href="https://github.com/manyan-chan" target="_blank" rel="noopener noreferrer">github.com/manyan-chan</a> &middot;
+            <a href="https://www.linkedin.com/in/richard-chanmy" target="_blank" rel="noopener noreferrer">LinkedIn</a> &middot;
+            <a href="https://manyan-chan.github.io" target="_blank" rel="noopener noreferrer">Portfolio</a>
           </p>
         </header>
 
-        <!-- Version 1: Quantitative Developer -->
-        <div id="cv-content-quant">
-          <div class="cv-section">
-            <h3 class="cv-section__title">Professional Summary</h3>
-            <p>
-              Quantitative Developer with experience in financial technology, electronic trading and Python-based strategy development. Combines software engineering experience across equities derivatives, credit trading and treasury analytics with practical backtesting, financial data processing and ongoing MSc Financial Engineering studies.
-            </p>
-          </div>
-
-          <div class="cv-section">
-            <h3 class="cv-section__title">Quantitative &amp; Technical Skills</h3>
-            <div class="cv-skills-list">
-              <p><strong>Strategy Development:</strong> Python backtesting, technical indicators, Bollinger Bands, moving averages, RSI, historical market-data analysis, strategy evaluation</p>
-              <p><strong>Financial Markets:</strong> Equities derivatives, credit trading, interest-rate derivatives, electronic trading, pricing workflows, order lifecycle, Banking Book NPV/NII</p>
-              <p><strong>Data &amp; Analytics:</strong> Pandas, NumPy, PostgreSQL, ETL, financial data processing, Matplotlib, Plotly Dash</p>
-              <p><strong>Software Engineering:</strong> Python, C#, Java, C++, JavaScript, SQL, Bash/Shell, FastAPI, Flask, Django, ReactJS, microservices, FIX 4.4</p>
-              <p><strong>Platforms &amp; Tools:</strong> ION Platform, OMS/EMS, AWS EC2, Linux/Unix, Windows Server, Git, Jenkins, TeamCity, CI/CD</p>
-            </div>
-          </div>
-
-          <div class="cv-section">
-            <h3 class="cv-section__title">Professional Experience</h3>
-
-            <div class="cv-role">
-              <div class="cv-role__top">
-                <span>Cr&eacute;dit Agricole CIB (CACIB)</span>
-                <span class="cv-role__date">Jan 2026 &ndash; Present | Hong Kong</span>
-              </div>
-              <p class="cv-role__sub">Production Engineer &ndash; Credit Trading Desk</p>
-              <ul class="cv-role__list">
-                <li>Contribute C# application functionality and enhancements to in-house front-office trading software supporting electronic trading of interest-rate derivatives, collaborating with trading and technical teams.</li>
-                <li>Support credit-trading operations on the ION Platform across Windows Server, on-premises servers and Linux/Unix environments.</li>
-                <li>Investigate pricing discrepancies, pre-trade risk validation errors, order configuration and trade lifecycle issues; perform root-cause analysis and coordinate incident resolution.</li>
-                <li>Assist with BAU workflows, including IMM rolls, trade checks and platform investigations.</li>
-                <li>Use SQL/PostgreSQL and shell scripts for troubleshooting and data validation; manage incidents and changes through ServiceNow and Jira.</li>
-              </ul>
-            </div>
-
-            <div class="cv-role">
-              <div class="cv-role__top">
-                <span>Barclays</span>
-                <span class="cv-role__date">Jun 2024 &ndash; Jun 2025 | Hong Kong</span>
-              </div>
-              <p class="cv-role__sub">Software Engineer &ndash; Equities Derivatives Sales &amp; Trading</p>
-              <ul class="cv-role__list">
-                <li>Developed Python event-driven microservices and front-office application components supporting equities derivatives trading workflows.</li>
-                <li>Implemented FIX 4.4 integration functionality, including session management, message parsing and validation, Execution Reports, and Order Cancel/Replace.</li>
-                <li>Worked on automated pricing and algorithmic execution components and supported integration with buy-side institutions.</li>
-              </ul>
-            </div>
-
-            <div class="cv-role">
-              <div class="cv-role__top">
-                <span>HSBC</span>
-                <span class="cv-role__date">Jul 2022 &ndash; Feb 2024 | Hong Kong</span>
-              </div>
-              <p class="cv-role__sub">Development Specialist &ndash; Market Treasury IT, Global Banking &amp; Markets</p>
-              <ul class="cv-role__list">
-                <li>Built Python ETL and data-processing workflows using Pandas and NumPy for Banking Book NPV and NII analytics.</li>
-                <li>Queried and validated financial datasets in PostgreSQL and developed dashboards using Plotly Dash and Matplotlib.</li>
-                <li>Supported SIT, UAT and regression testing, including test automation and defect investigation.</li>
-              </ul>
-            </div>
-
-            <div class="cv-role">
-              <div class="cv-role__top">
-                <span>NineBarrack</span>
-                <span class="cv-role__date">Jan 2022 &ndash; May 2022 | Hong Kong</span>
-              </div>
-              <p class="cv-role__sub">Quant Developer (Part-time)</p>
-              <ul class="cv-role__list">
-                <li>Developed Python backtesting workflows with Pandas and NumPy to evaluate technical-indicator-based trading strategies.</li>
-                <li>Implemented signals using Bollinger Bands, moving averages and RSI, and analysed historical market data.</li>
-                <li>Built strategy dashboards with Flask, ReactJS and Socket.IO; used AWS EC2 and CI/CD workflows for deployment.</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="cv-section">
-            <h3 class="cv-section__title">Education</h3>
-            <div class="cv-edu-row">
-              <span><strong>WorldQuant University</strong> &mdash; MSc in Financial Engineering</span>
-              <span class="cv-role__date">Apr 2025 &ndash; Expected Apr 2027</span>
-            </div>
-            <div class="cv-edu-row">
-              <span><strong>The University of Hong Kong (HKU)</strong> &mdash; BBA in Information Systems and Computer Science (2:1 Honours)</span>
-              <span class="cv-role__date">Graduated Jun 2022</span>
-            </div>
-          </div>
-
-          <div class="cv-section">
-            <h3 class="cv-section__title">Certifications &amp; Languages</h3>
-            <p>
-              CFA Institute Investment Foundations; Bloomberg Market Concepts; Python Institute Programming with Python Professional Certificate; Anaconda Python for Data Science Professional Certificate; Data Engineering Foundations (Astronomer); Ubuntu Linux Professional Certificate (Canonical); HackerRank Software Engineer Certificate and Problem Solving (Intermediate); Cisco Certificate in Ethical Hacking.
-            </p>
-            <p style="margin-top: 6px;"><strong>Languages:</strong> English &middot; Cantonese &middot; Putonghua</p>
-          </div>
+        <div id="resume-dynamic-body">
+          <div class="cv-loading">Loading latest resume from github.com/manyan-chan/resume&hellip;</div>
         </div>
-
-        <!-- Version 2: Electronic Trading Engineer -->
-        <div id="cv-content-trading" class="is-hidden">
-          <div class="cv-section">
-            <h3 class="cv-section__title">Professional Summary</h3>
-            <p>
-              Electronic Trading Software Engineer with experience developing and supporting front-office trading applications across credit, equities derivatives and banking technology. Hands-on experience with C#, Python, FIX 4.4, SQL and production engineering, including electronic trading functionality for interest-rate derivatives.
-            </p>
-          </div>
-
-          <div class="cv-section">
-            <h3 class="cv-section__title">Professional Experience</h3>
-
-            <div class="cv-role">
-              <div class="cv-role__top">
-                <span>Cr&eacute;dit Agricole CIB (CACIB)</span>
-                <span class="cv-role__date">Jan 2026 &ndash; Present | Hong Kong</span>
-              </div>
-              <p class="cv-role__sub">Production Engineer &ndash; Credit Trading Desk</p>
-              <ul class="cv-role__list">
-                <li>Support BAU trading operations on the ION Platform across Windows Server, on-premises infrastructure and Linux/Unix environments.</li>
-                <li>Contribute C# application functionality and enhancements to in-house front-office trading software supporting electronic trading of interest-rate derivatives, working with trading and technical teams.</li>
-                <li>Investigate production incidents involving pricing discrepancies, pre-trade risk validation, order configuration and trade lifecycle processing; perform root-cause analysis and coordinate resolution.</li>
-                <li>Support credit-trading workflows, including IMM rolls, trade checks and day-to-day platform investigations.</li>
-                <li>Use SQL/PostgreSQL and shell scripts for troubleshooting and data validation; track incidents and changes through ServiceNow and Jira, alongside platform monitoring tools.</li>
-              </ul>
-            </div>
-
-            <div class="cv-role">
-              <div class="cv-role__top">
-                <span>Barclays</span>
-                <span class="cv-role__date">Jun 2024 &ndash; Jun 2025 | Hong Kong</span>
-              </div>
-              <p class="cv-role__sub">Software Engineer &ndash; Equities Derivatives Sales &amp; Trading</p>
-              <ul class="cv-role__list">
-                <li>Developed Python event-driven microservices and front-office trading application components for equities derivatives workflows.</li>
-                <li>Implemented and supported FIX 4.4 integrations, including session management, message parsing and validation, Execution Reports, and Order Cancel/Replace flows.</li>
-                <li>Built and enhanced automated pricing and algorithmic execution components in collaboration with front-office stakeholders.</li>
-                <li>Supported connectivity and workflow integration with buy-side institutions, investigating application and message-level issues.</li>
-              </ul>
-            </div>
-
-            <div class="cv-role">
-              <div class="cv-role__top">
-                <span>HSBC</span>
-                <span class="cv-role__date">Jul 2022 &ndash; Feb 2024 | Hong Kong</span>
-              </div>
-              <p class="cv-role__sub">Development Specialist &ndash; Market Treasury IT, Global Banking &amp; Markets</p>
-              <ul class="cv-role__list">
-                <li>Developed Python ETL and data-processing workflows using Pandas and NumPy for Banking Book NPV and NII analytics.</li>
-                <li>Worked with PostgreSQL to query, validate and transform financial data used in treasury analysis.</li>
-                <li>Built analytical dashboards and visualisations using Plotly Dash and Matplotlib.</li>
-                <li>Supported SIT, UAT and regression testing, including test automation and investigation of data or application defects.</li>
-              </ul>
-            </div>
-
-            <div class="cv-role">
-              <div class="cv-role__top">
-                <span>NineBarrack</span>
-                <span class="cv-role__date">Jan 2022 &ndash; May 2022 | Hong Kong</span>
-              </div>
-              <p class="cv-role__sub">Quant Developer (Part-time)</p>
-              <ul class="cv-role__list">
-                <li>Developed Python backtesting workflows using Pandas and NumPy to evaluate technical-indicator-based trading strategies.</li>
-                <li>Implemented strategy signals using Bollinger Bands, moving averages and RSI, and analysed historical market data.</li>
-                <li>Built monitoring and visualisation features with Flask, ReactJS and Socket.IO; used AWS EC2 and CI/CD workflows for deployment.</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="cv-section">
-            <h3 class="cv-section__title">Technical Skills</h3>
-            <div class="cv-skills-list">
-              <p><strong>Programming:</strong> Python, C#, Java, C++, JavaScript, SQL, Bash/Shell</p>
-              <p><strong>Trading Technology:</strong> FIX 4.4, FIX session management, Execution Reports, Order Cancel/Replace, ION Platform, OMS/EMS, pre-trade risk workflows</p>
-              <p><strong>Frameworks &amp; Data:</strong> FastAPI, Flask, Django, ReactJS, PostgreSQL, Pandas, NumPy, ETL, Matplotlib, Plotly Dash</p>
-              <p><strong>Infrastructure &amp; Tools:</strong> Windows Server, Linux/Unix, on-premises environments, AWS EC2, Jenkins, TeamCity, Git, CI/CD, ServiceNow, Jira, monitoring tools</p>
-            </div>
-          </div>
-
-          <div class="cv-section">
-            <h3 class="cv-section__title">Education</h3>
-            <div class="cv-edu-row">
-              <span><strong>WorldQuant University</strong> &mdash; MSc in Financial Engineering</span>
-              <span class="cv-role__date">Apr 2025 &ndash; Expected Apr 2027</span>
-            </div>
-            <div class="cv-edu-row">
-              <span><strong>The University of Hong Kong (HKU)</strong> &mdash; BBA in Information Systems and Computer Science (2:1 Honours)</span>
-              <span class="cv-role__date">Graduated Jun 2022</span>
-            </div>
-          </div>
-
-          <div class="cv-section">
-            <h3 class="cv-section__title">Certifications &amp; Languages</h3>
-            <p>
-              CFA Institute Investment Foundations; Bloomberg Market Concepts; Python Institute Programming with Python Professional Certificate; Anaconda Python for Data Science Professional Certificate; Data Engineering Foundations (Astronomer); Ubuntu Linux Professional Certificate (Canonical); HackerRank Software Engineer Certificate and Problem Solving (Intermediate); Cisco Certificate in Ethical Hacking.
-            </p>
-            <p style="margin-top: 6px;"><strong>Languages:</strong> English &middot; Cantonese &middot; Putonghua</p>
-          </div>
-        </div>
-
       </div>
     </div>
   </div>

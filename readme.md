@@ -13,7 +13,7 @@ Built with pure semantic HTML, Vanilla CSS (`styles.css`), and lightweight depen
 * **Concise Gallery-Style Flow:** Alternating light (`#ffffff` / `#f5f5f7`) and obsidian (`#000000`) chapters with an adaptive frosted navigation bar.
 * **Progressive Disclosure:** High-level institutional summaries at a glance, with smooth inline expansion (`+`) for full engineering responsibilities and technology stacks.
 * **Apple-Style Tech Specs Layout:** Clean typographic specification grid across Languages, Trading & Markets, Quant & Data, and Platforms & Delivery.
-* **Tailored Printable Resume Sheet:** Built-in modal switcher for both **Quantitative Developer** and **Electronic Trading Engineer** resumes with clean A4/Letter print-to-PDF support.
+* **Live-Synced Resume Sheet:** Dynamically fetches and renders all role-tailored LaTeX resumes directly from [`manyan-chan/resume`](https://github.com/manyan-chan/resume) (`HEAD` / default branch), automatically discovers newly added `.tex` variants, links directly to source and GitHub Actions compiled PDFs, and supports clean A4/Letter print-to-PDF output.
 
 ---
 
